@@ -1,0 +1,41 @@
+:root{
+    --background:#F7EDE2;
+    --card-background:#F5CAC3;
+    --aside-background:#D5E0CC;
+    --pink:#f28482;
+    --bs-body-font-family: "Times New Roman", Times, serif;
+}
+body{
+    background-color: var(--background);
+}
+.portfolio-navbar,
+.portfolio-footer{
+    background-color: var(--pink)
+}
+.portfolio-sidebar{
+    background-color: var(--aside-background);
+    --bs-border-color: var(--pink);
+}
+
+.project-image,
+.blog-image{
+    height: 180px;
+}
+
+.about-card,
+.project-card,
+.experience-card,
+.education-card,
+.blog-card {
+    --bs-card-bg: var(--card-background);
+}
+
+#nav-links .navbar-nav{
+    --bs-nav-link-color: black;
+    --bs-nav-link-hover-color: white;
+}
+.portfolio-footer,
+.portfolio-sidebar{
+    --bs-link-color-rgb: 0,0,0;
+    --bs-link-hover-color-rgb:255,255,255;
+}
